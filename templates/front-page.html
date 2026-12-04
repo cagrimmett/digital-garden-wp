@@ -1,0 +1,141 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+
+<!-- wp:group {"tagName":"main","className":"garden-home","align":"full","layout":{"type":"constrained"}} -->
+<main class="wp-block-group alignfull garden-home"><!-- wp:group {"className":"wp-block-post-content entry-content","layout":{"type":"constrained"}} -->
+<div class="wp-block-group wp-block-post-content entry-content"><!-- wp:group {"className":"garden-intro","layout":{"type":"constrained"}} -->
+<div class="wp-block-group garden-intro"><!-- wp:paragraph {"className":"garden-intro__lede"} -->
+<p class="garden-intro__lede">Welcome to my digital garden. Replace this with a sentence about who you are and what grows here.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>This space is meant to evolve and change over time. Notes here are planted early and tended often, so expect half-formed thoughts alongside older ones.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"garden-section","layout":{"type":"default"}} -->
+<div class="wp-block-group garden-section"><!-- wp:heading {"className":"garden-section__title"} -->
+<h2 class="wp-block-heading garden-section__title">Areas</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"garden-section__note"} -->
+<p class="garden-section__note">The main beds of the garden. Link each one to a top-level page that lists its child pages.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list {"className":"garden-areas"} -->
+<ul class="wp-block-list garden-areas"><!-- wp:list-item -->
+<li><a href="#">Area one</a></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="#">Area two</a></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="#">Area three</a></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="#">Area four</a></li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"garden-section","layout":{"type":"default"}} -->
+<div class="wp-block-group garden-section"><!-- wp:heading {"className":"garden-section__title"} -->
+<h2 class="wp-block-heading garden-section__title">Recently planted</h2>
+<!-- /wp:heading -->
+
+<!-- wp:query {"queryId":1,"query":{"perPage":10,"pages":0,"offset":0,"postType":"page","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":false},"className":"garden-feed"} -->
+<div class="wp-block-query garden-feed"><!-- wp:post-template {"className":"garden-feed__list","layout":{"type":"default"}} -->
+<!-- wp:group {"className":"garden-feed__item","layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between","verticalAlignment":"center"}} -->
+<div class="wp-block-group garden-feed__item"><!-- wp:post-title {"level":3,"isLink":true,"className":"garden-feed__title"} /-->
+
+<!-- wp:post-date {"format":"M j, Y","className":"garden-feed__date"} /--></div>
+<!-- /wp:group -->
+<!-- /wp:post-template -->
+
+<!-- wp:query-no-results -->
+<!-- wp:paragraph -->
+<p>Nothing planted yet.</p>
+<!-- /wp:paragraph -->
+<!-- /wp:query-no-results --></div>
+<!-- /wp:query --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"garden-section","layout":{"type":"default"}} -->
+<div class="wp-block-group garden-section"><!-- wp:heading {"className":"garden-section__title"} -->
+<h2 class="wp-block-heading garden-section__title" id="recently-tended">Recently tended</h2>
+<!-- /wp:heading -->
+
+<!-- wp:query {"queryId":2,"query":{"perPage":10,"pages":0,"offset":0,"postType":"page","order":"desc","orderBy":"modified","author":"","search":"","exclude":[],"sticky":"","inherit":false},"className":"garden-feed"} -->
+<div class="wp-block-query garden-feed"><!-- wp:post-template {"className":"garden-feed__list","layout":{"type":"default"}} -->
+<!-- wp:group {"className":"garden-feed__item","layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between","verticalAlignment":"center"}} -->
+<div class="wp-block-group garden-feed__item"><!-- wp:post-title {"level":3,"isLink":true,"className":"garden-feed__title"} /-->
+
+<!-- wp:post-date {"format":"M j, Y","className":"garden-feed__date","metadata":{"bindings":{"datetime":{"source":"core/post-data","args":{"field":"modified"}}}}} /--></div>
+<!-- /wp:group -->
+<!-- /wp:post-template -->
+
+<!-- wp:query-no-results -->
+<!-- wp:paragraph -->
+<p>Nothing tended yet.</p>
+<!-- /wp:paragraph -->
+<!-- /wp:query-no-results --></div>
+<!-- /wp:query --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"garden-section","layout":{"type":"default"}} -->
+<div class="wp-block-group garden-section"><!-- wp:group {"className":"garden-section__head","layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between","verticalAlignment":"bottom"}} -->
+<div class="wp-block-group garden-section__head"><!-- wp:heading {"className":"garden-section__title"} -->
+<h2 class="wp-block-heading garden-section__title">Bookmarks</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"garden-section__more"} -->
+<p class="garden-section__more"><a href="/bookmarks/">See all bookmarks</a></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:query {"queryId":3,"query":{"perPage":8,"pages":0,"offset":0,"postType":"indieblocks_note","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":false},"className":"garden-marks"} -->
+<div class="wp-block-query garden-marks"><!-- wp:post-template {"className":"garden-marks__list","layout":{"type":"default"}} -->
+<!-- wp:group {"className":"garden-mark","layout":{"type":"default"}} -->
+<div class="wp-block-group garden-mark"><!-- wp:post-date {"format":"M j, Y","isLink":true,"className":"garden-mark__date"} /-->
+
+<!-- wp:post-content {"className":"garden-mark__body"} /--></div>
+<!-- /wp:group -->
+<!-- /wp:post-template -->
+
+<!-- wp:query-no-results -->
+<!-- wp:paragraph -->
+<p>No bookmarks yet.</p>
+<!-- /wp:paragraph -->
+<!-- /wp:query-no-results --></div>
+<!-- /wp:query --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"garden-gateway","layout":{"type":"default"}} -->
+<div class="wp-block-group garden-gateway"><!-- wp:heading {"className":"garden-section__title"} -->
+<h2 class="wp-block-heading garden-section__title">Find your way around</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"garden-section__note"} -->
+<p class="garden-section__note">Point these at your own index, category and tag pages.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list {"className":"garden-gateway__links"} -->
+<ul class="wp-block-list garden-gateway__links"><!-- wp:list-item -->
+<li><a href="#">Full page index</a></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="#">Categories</a></li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><a href="#">Tags</a></li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer","className":"site-footer-container"} /-->

@@ -34,6 +34,15 @@ The templates use blocks from these plugins. Without them those blocks simply do
 2. Clone this repo into `wp-content/themes/chucks-garden`.
 3. Activate **Chuck's Garden** under Appearance → Themes.
 
+## Home page and footer
+
+Both ship with placeholder text and links. Edit them under Appearance → Editor:
+
+- **Home page:** Templates → Front Page. Rewrite the intro, point the Areas list at your own top-level pages, and fix the "Find your way around" links. The Recently planted, Recently tended and Bookmarks lists fill themselves in. Bookmarks needs IndieBlocks.
+- **Footer:** Patterns → Template Parts → Footer. Replace the placeholder links and the colophon.
+
+The Front Page template is used whether your site shows latest posts or a static page on the front. To build the home page as a regular page instead, replace everything between the header and footer in the Front Page template with a Content block.
+
 ## Structure
 
 - `theme.json`: palette, type scale, spacing and layout sizes
